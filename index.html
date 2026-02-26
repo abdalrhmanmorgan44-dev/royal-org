@@ -1,0 +1,1573 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خدمات في عالم البرمجة | احترافية بلا حدود</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --white: #ffffff;
+            --light-gray: #f4f4f4;
+            --dark-gray: #333333;
+            --gold: #D4AF37; /* لون ذهبي ملكي */
+            --gold-hover: #B8860B;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Cairo', sans-serif;
+        }
+
+        body {
+            background-color: var(--white);
+            color: var(--dark-gray);
+            line-height: 1.6;
+        }
+
+        /* الهيدر (القائمة) */
+        header {
+            background: var(--white);
+            padding: 20px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: var(--gold);
+        }
+
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: var(--dark-gray);
+            font-weight: 400;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--gold);
+        }
+
+        /* القسم الرئيسي */
+        .hero {
+            height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(135deg, #ffffff 0%, #f9f9f9 100%);
+            border-bottom: 5px solid var(--gold);
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: #666;
+            max-width: 600px;
+        }
+
+        /* الأقسام (الخدمات) */
+        .section {
+            padding: 80px 10%;
+            text-align: center;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            margin-bottom: 40px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title::after {
+            content: '';
+            width: 50%;
+            height: 3px;
+            background: var(--gold);
+            position: absolute;
+            bottom: -10px;
+            left: 25%;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .service-card {
+            background: var(--light-gray);
+            padding: 30px;
+            border-radius: 10px;
+            transition: 0.3s;
+            border: 1px solid transparent;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--gold);
+            background: #fff;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+        }
+
+        .service-card h3 {
+            color: var(--gold);
+            margin-bottom: 15px;
+        }
+
+        /* زر التواصل */
+        .btn-gold {
+            background-color: var(--gold);
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 5px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+
+        .btn-gold:hover {
+            background-color: var(--gold-hover);
+        }
+
+        footer {
+            background: var(--dark-gray);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">خدمات في عالم البرمجة</div>
+        <nav>
+            <a href="#home">الرئيسية</a>
+            <a href="#services">خدماتي</a>
+            <a href="#about">من نحن</a>
+            <a href="#contact">اتصل بنا</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>نحول أفكارك إلى <span style="color:var(--gold)">واقع رقمي</span></h1>
+        <p>مرحباً بك، أنا مبرمج شغوف ببناء تطبيقات ومواقع برمجية متطورة تلبي احتياجاتك الاحترافية.</p>
+        <a href="#contact" class="btn-gold">ابدأ مشروعك الآن</a>
+    </section>
+
+    <section class="section" id="services">
+        <h2 class="section-title">خدماتي المتميزة</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>تطوير المواقع</h3>
+                <p>بناء مواقع سريعة ومتجاوبة مع كافة الشاشات بأحدث التقنيات.</p>
+            </div>
+            <div class="service-card">
+                <h3>تطبيقات الموبايل</h3>
+                <p>حلول برمجية مبتكرة لنظامي الأندرويد والـ iOS.</p>
+            </div>
+            <div class="service-card">
+                <h3>استشارات برمجية</h3>
+                <p>أساعدك في اختيار أفضل الأدوات واللغات لبناء مشروعك.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background-color: var(--light-gray);" id="about">
+        <h2 class="section-title">من نحن</h2>
+        <p style="max-width: 800px; margin: 0 auto;">نحن منظمة تقنية تركز على الجودة والاحترافية. هدفنا ليس مجرد كتابة كود، بل بناء تجربة مستخدم فريدة تساعد أصحاب الأعمال على النمو والنجاح في السوق الرقمي.</p>
+    </section>
+
+    <section class="section" id="contact">
+        <h2 class="section-title">اتصل بنا</h2>
+        <p>جاهز لنقل فكرتك للمستوى التالي؟ تواصل معي اليوم!</p>
+        <p style="font-weight: bold; margin-top: 20px; color: var(--gold);">البريد الإلكتروني: info@programming-world.com</p>
+    </section>
+
+    <footer>
+        <p>جميع الحقوق محفوظة &copy; 2026 - خدمات في عالم البرمجة</p>
+          <section class="section" id="portfolio" style="background-color: #fff;">
+        <h2 class="section-title">نماذج من أعمالي</h2>
+        <div class="services-grid">
+            
+            <div class="service-card" style="border-bottom: 3px solid var(--gold);">
+                <div style="background: #e0e0e0; height: 150px; border-radius: 5px; margin-bottom: 15px; display: flex; align-items: center; justify-content: center; color: #999;">
+                    <span>صورة المشروع 1</span>
+                </div>
+                <h3>نظام إدارة مستودعات</h3>
+                <p>برنامج متكامل لإدارة المخازن والمبيعات باستخدام أحدث لغات البرمجة.</p>
+                <a href="#" style="color: var(--gold); text-decoration: none; font-weight: bold; font-size: 0.9rem;">عرض التفاصيل ←</a>
+            </div>
+
+            <div class="service-card" style="border-bottom: 3px solid var(--gold);">
+                <div style="background: #e0e0e0; height: 150px; border-radius: 5px; margin-bottom: 15px; display: flex; align-items: center; justify-content: center; color: #999;">
+                    <span>صورة المشروع 2</span>
+                </div>
+                <h3>تطبيق متجر إلكتروني</h3>
+                <p>تطبيق موبايل يتيح للمستخدمين الشراء والدفع عبر الإنترنت بكل سهولة.</p>
+                <a href="#" style="color: var(--gold); text-decoration: none; font-weight: bold; font-size: 0.9rem;">عرض التفاصيل ←</a>
+            </div>
+
+            <div class="service-card" style="border-bottom: 3px solid var(--gold);">
+                <div style="background: #e0e0e0; height: 150px; border-radius: 5px; margin-bottom: 15px; display: flex; align-items: center; justify-content: center; color: #999;">
+                    <span>صورة المشروع 3</span>
+                </div>
+                <h3>منصة تعليمية</h3>
+                <p>موقع ويب مخصص للدورات التدريبية عبر الإنترنت مع نظام اختبارات.</p>
+                <a href="#" style="color: var(--gold); text-decoration: none; font-weight: bold; font-size: 0.9rem;">عرض التفاصيل ←</a>
+            </div>
+
+        </div>
+    </section>
+
+    </footer>
+    <section class="section" style="background-color: var(--light-gray);">
+        <h2 class="section-title">خبير البرمجيات المتكاملة</h2>
+        <p style="margin-bottom: 40px;">من كتابة السطر الأول للكود وحتى إطلاق المنظومات العملاقة</p>
+
+        <div style="display: flex; justify-content: center; margin-bottom: 50px;">
+            <div style="width: 120px; height: 120px; border: 4px solid var(--gold); border-radius: 50%; display: flex; align-items: center; justify-content: center; position: relative; background: white; box-shadow: 0 10px 20px rgba(0,0,0,0.1);">
+                <span style="color: var(--gold); font-size: 40px; font-weight: bold;">&lt;S&gt;</span>
+                <div style="position: absolute; bottom: -15px; background: var(--gold); color: white; padding: 2px 10px; border-radius: 10px; font-size: 12px; font-weight: bold;">PREMIUM</div>
+            </div>
+        </div>
+
+        <div class="services-grid">
+            <div class="service-card" style="border-top: 5px solid var(--gold);">
+                <div style="font-size: 40px; margin-bottom: 10px;">🏗️</div>
+                <h3>بناء المنظومات (Systems)</h3>
+                <p>تخطيط وتنفيذ بنية تحتية برمجية متكاملة للمؤسسات والشركات الكبرى.</p>
+            </div>
+
+            <div class="service-card" style="border-top: 5px solid var(--gold);">
+                <div style="font-size: 40px; margin-bottom: 10px;">🤖</div>
+                <h3>البوتات والأتمتة</h3>
+                <p>تطوير بوتات ذكية وبرامج أتمتة المهام لتوفير الوقت والجهد بدقة 100%.</p>
+            </div>
+
+            <div class="service-card" style="border-top: 5px solid var(--gold);">
+                <div style="font-size: 40px; margin-bottom: 10px;">💻</div>
+                <h3>تطبيقات الديسكتوب</h3>
+                <p>برمجة تطبيقات سطح المكتب (Windows/Mac) بأداء عالي واستقرار تام.</p>
+            </div>
+
+            <div class="service-card" style="border-top: 5px solid var(--gold);">
+                <div style="font-size: 40px; margin-bottom: 10px;">📜</div>
+                <h3>كتابة الكود الخام</h3>
+                <p>إتقان تام لجميع لغات البرمجة مع الالتزام بأعلى معايير الـ Clean Code.</p>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        document.querySelector('.logo').innerHTML = '<span style="color:var(--gold)">&lt;S&gt;</span> خدمات البرمجة الشاملة';
+    </script>
+    <section class="section" style="background: white;">
+        <h2 class="section-title">لماذا تختار منظومتنا؟</h2>
+        <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; margin-top: 30px;">
+            
+            <div style="flex: 1; min-width: 200px; padding: 20px; border: 1px dashed var(--gold); border-radius: 10px;">
+                <h4 style="color: var(--gold);">⚡ سرعة فائقة</h4>
+                <p style="font-size: 0.9rem;">أكوادنا محسنة لتعطي أفضل أداء وسرعة استجابة في العالم.</p>
+            </div>
+
+            <div style="flex: 1; min-width: 200px; padding: 20px; border: 1px dashed var(--gold); border-radius: 10px;">
+                <h4 style="color: var(--gold);">🛡️ أمان مطلق</h4>
+                <p style="font-size: 0.9rem;">حماية البيانات وتشفير المنظومات هو أولويتنا القصوى.</p>
+            </div>
+
+            <div style="flex: 1; min-width: 200px; padding: 20px; border: 1px dashed var(--gold); border-radius: 10px;">
+                <h4 style="color: var(--gold);">🤖 دعم الذكاء الاصطناعي</h4>
+                <p style="font-size: 0.9rem;">ندمج أدوات الـ AI في كل برمجياتنا لضمان مواكبة المستقبل.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <a href="https://wa.me/201234567890" target="_blank" 
+       style="position: fixed; bottom: 30px; left: 30px; background: #25d366; color: white; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 30px; box-shadow: 0 5px 15px rgba(0,0,0,0.2); text-decoration: none; z-index: 9999;">
+       <span style="font-family: sans-serif;">💬</span>
+    </a>
+
+    <style>
+        .service-card:hover {
+            box-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
+        }
+        /* تحسين شكل السكرول بار */
+        ::-webkit-scrollbar { width: 10px; }
+        ::-webkit-scrollbar-track { background: var(--light-gray); }
+        ::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 5px; }
+    </style>
+<style>
+    /* تعديل القائمة للموبايل */
+    @media (max-width: 600px) {
+        header {
+            flex-direction: column; /* يخلي اللوجو فوق والمنيو تحت */
+            padding: 15px;
+            text-align: center;
+        }
+
+        .logo {
+            margin-bottom: 15px;
+            font-size: 20px;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap; /* يخلي اللينكات تنزل سطر جديد لو المساحة ضيقة */
+            justify-content: center;
+            gap: 10px;
+        }
+
+        nav a {
+            margin: 5px;
+            font-size: 14px; /* تصغير الخط شوية عشان يكفي */
+            background: var(--light-gray);
+            padding: 5px 10px;
+            border-radius: 5px;
+            border: 1px solid #eee;
+        }
+    }
+</style>
+    <section class="section" style="background: linear-gradient(135deg, var(--dark-gray) 0%, #000 100%); color: var(--gold); padding: 50px 10%;">
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-around; gap: 30px; text-align: center;">
+            <div>
+                <h2 style="font-size: 2.5rem; margin-bottom: 5px;">+50</h2>
+                <p style="color: white; font-size: 0.9rem;">منظومة مكتملة</p>
+            </div>
+            <div>
+                <h2 style="font-size: 2.5rem; margin-bottom: 5px;">1M+</h2>
+                <p style="color: white; font-size: 0.9rem;">سطر كود نظيف</p>
+            </div>
+            <div>
+                <h2 style="font-size: 2.5rem; margin-bottom: 5px;">100%</h2>
+                <p style="color: white; font-size: 0.9rem;">رضا العملاء</p>
+            </div>
+            <div>
+                <h2 style="font-size: 2.5rem; margin-bottom: 5px;">24/7</h2>
+                <p style="color: white; font-size: 0.9rem;">دعم فني متواصل</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="faq">
+        <h2 class="section-title">أسئلة يتكرر طرحها</h2>
+        <div style="max-width: 800px; margin: 0 auto; text-align: right;">
+            
+            <details style="background: var(--light-gray); padding: 15px; border-radius: 8px; margin-bottom: 10px; cursor: pointer;">
+                <summary style="font-weight: bold; color: var(--dark-gray);">هل تدعم البرمجيات بعد التسليم؟</summary>
+                <p style="margin-top: 10px; font-size: 0.9rem; color: #666;">نعم، نوفر فترة دعم فني مجانية وصيانة دورية لضمان عمل المنظومة بأفضل كفاءة.</p>
+            </details>
+
+            <details style="background: var(--light-gray); padding: 15px; border-radius: 8px; margin-bottom: 10px; cursor: pointer;">
+                <summary style="font-weight: bold; color: var(--dark-gray);">ما هي اللغات البرمجية التي تستخدمها؟</summary>
+                <p style="margin-top: 10px; font-size: 0.9rem; color: #666;">نحن نتقن كافة اللغات الحديثة (Python, JS, C#, PHP) ونختار الأنسب حسب طبيعة مشروعك.</p>
+            </details>
+
+            <details style="background: var(--light-gray); padding: 15px; border-radius: 8px; margin-bottom: 10px; cursor: pointer;">
+                <summary style="font-weight: bold; color: var(--dark-gray);">كم يستغرق بناء موقع احترافي؟</summary>
+                <p style="margin-top: 10px; font-size: 0.9rem; color: #666;">يعتمد ذلك على حجم المشروع، ولكن المواقع التعريفية تأخذ عادةً من 3 إلى 7 أيام عمل.</p>
+            </details>
+        </div>
+    </section>
+
+    <style>
+        details[open] summary {
+            color: var(--gold);
+            border-bottom: 1px solid var(--gold);
+            padding-bottom: 10px;
+            margin-bottom: 10px;
+        }
+        details summary { outline: none; list-style: none; }
+        details summary::-webkit-details-marker { display: none; }
+    </style>
+    <section class="section" style="background-color: var(--light-gray);">
+        <h2 class="section-title">قالوا عن خدماتنا</h2>
+        <div class="services-grid">
+            
+            <div style="background: white; padding: 25px; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); position: relative;">
+                <div style="color: var(--gold); font-size: 30px; position: absolute; top: 10px; right: 20px;">"</div>
+                <p style="font-style: italic; margin-top: 15px;">"من أفضل المبرمجين الذين تعاملت معهم، دقة في المواعيد وكود نظيف جداً."</p>
+                <h4 style="margin-top: 15px; color: var(--gold);">— م. أحمد علي</h4>
+            </div>
+
+            <div style="background: white; padding: 25px; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); position: relative;">
+                <div style="color: var(--gold); font-size: 30px; position: absolute; top: 10px; right: 20px;">"</div>
+                <p style="font-style: italic; margin-top: 15px;">"قام ببناء منظومة كاملة لشركتي في وقت قياسي، أنصح به بشدة لكل صاحب مشروع."</p>
+                <h4 style="margin-top: 15px; color: var(--gold);">— سارة محمود</h4>
+            </div>
+
+        </div>
+    </section>
+
+    <footer style="background: #1a1a1a; color: white; padding: 60px 10% 20px; text-align: right;">
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px; margin-bottom: 40px;">
+            
+            <div style="flex: 1; min-width: 250px;">
+                <h3 style="color: var(--gold); margin-bottom: 20px;">&lt;S&gt; خدمات البرمجة</h3>
+                <p style="font-size: 0.9rem; color: #ccc;">نحن لا نبيع كوداً، نحن نصنع حلولاً ذكية تساهم في نمو أعمالك وتطوير رؤيتك الرقمية للمستقبل.</p>
+            </div>
+
+            <div style="flex: 1; min-width: 150px;">
+                <h3 style="color: var(--gold); margin-bottom: 20px;">روابط سريعة</h3>
+                <ul style="list-style: none;">
+                    <li><a href="#home" style="color: #ccc; text-decoration: none; display: block; margin-bottom: 10px;">الرئيسية</a></li>
+                    <li><a href="#services" style="color: #ccc; text-decoration: none; display: block; margin-bottom: 10px;">خدماتنا</a></li>
+                    <li><a href="#portfolio" style="color: #ccc; text-decoration: none; display: block; margin-bottom: 10px;">أعمالنا</a></li>
+                </ul>
+            </div>
+
+            <div style="flex: 1; min-width: 150px;">
+                <h3 style="color: var(--gold); margin-bottom: 20px;">تواصل معنا</h3>
+                <p style="color: #ccc; font-size: 0.9rem;">📍 متاح للعمل عن بعد عالمياً</p>
+                <p style="color: #ccc; font-size: 0.9rem; margin-top: 10px;">📧 info@yourdomain.com</p>
+            </div>
+
+        </div>
+        <hr style="border: 0; border-top: 1px solid #333; margin-bottom: 20px;">
+        <p style="text-align: center; font-size: 0.8rem; color: #777;">جميع الحقوق محفوظة © 2026 | صُنع بشغف بواسطة المنظمة التقنية</p>
+    </footer>
+
+    <style>
+        html { scroll-behavior: smooth; }
+    </style>
+    <section class="section" id="pricing" style="background-color: #fff;">
+        <h2 class="section-title">باقات الاستثمار البرمجي</h2>
+        <div class="services-grid">
+            
+            <div class="service-card" style="border: 1px solid #eee; position: relative;">
+                <h3 style="color: var(--dark-gray);">الباقة التعريفية</h3>
+                <div style="font-size: 1.5rem; margin: 20px 0; color: var(--gold);">بداية من <span style="font-weight: bold;">$299</span></div>
+                <ul style="list-style: none; text-align: right; font-size: 0.9rem; margin-bottom: 20px;">
+                    <li style="margin-bottom: 10px;">✔️ موقع تعريفي (Landing Page)</li>
+                    <li style="margin-bottom: 10px;">✔️ متوافق مع الموبايل</li>
+                    <li style="margin-bottom: 10px;">✔️ ربط دومين احترافي</li>
+                    <li style="margin-bottom: 10px; color: #ccc;">❌ دعم فني 24/7</li>
+                </ul>
+                <a href="#contact" class="btn-gold" style="width: 100%; font-size: 0.9rem;">اطلبها الآن</a>
+            </div>
+
+            <div class="service-card" style="border: 2px solid var(--gold); transform: scale(1.05); z-index: 10; background: white;">
+                <div style="position: absolute; top: -15px; left: 50%; transform: translateX(-50%); background: var(--gold); color: white; padding: 2px 15px; border-radius: 20px; font-size: 0.8rem; font-weight: bold;">الأكثر طلباً</div>
+                <h3 style="color: var(--dark-gray);">باقة المنظومات</h3>
+                <div style="font-size: 1.5rem; margin: 20px 0; color: var(--gold);">بداية من <span style="font-weight: bold;">$899</span></div>
+                <ul style="list-style: none; text-align: right; font-size: 0.9rem; margin-bottom: 20px;">
+                    <li style="margin-bottom: 10px;">✔️ لوحة تحكم كاملة</li>
+                    <li style="margin-bottom: 10px;">✔️ ربط قواعد بيانات</li>
+                    <li style="margin-bottom: 10px;">✔️ نظام عضوية وتشفير</li>
+                    <li style="margin-bottom: 10px;">✔️ دعم فني لمدة 6 أشهر</li>
+                </ul>
+                <a href="#contact" class="btn-gold" style="width: 100%; font-size: 0.9rem;">اختار الاحترافية</a>
+            </div>
+
+            <div class="service-card" style="border: 1px solid #eee;">
+                <h3 style="color: var(--dark-gray);">باقة الـ Custom</h3>
+                <div style="font-size: 1.5rem; margin: 20px 0; color: var(--gold);">حسب المتطلبات</div>
+                <ul style="list-style: none; text-align: right; font-size: 0.9rem; margin-bottom: 20px;">
+                    <li style="margin-bottom: 10px;">✔️ بوتات ذكاء اصطناعي</li>
+                    <li style="margin-bottom: 10px;">✔️ تطبيقات ديسكتوب</li>
+                    <li style="margin-bottom: 10px;">✔️ أتمتة شاملة للمنشأة</li>
+                    <li style="margin-bottom: 10px;">✔️ استضافة سحابية خاصة</li>
+                </ul>
+                <a href="#contact" class="btn-gold" style="width: 100%; font-size: 0.9rem;">تواصل للتفاصيل</a>
+            </div>
+
+        </div>
+    </section>
+
+    <style>
+        .service-card {
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .service-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+    </style>
+    <section class="section" id="real-contact" style="background: var(--light-gray); border-top: 2px solid var(--gold);">
+        <h2 class="section-title">تواصل مباشر مع المطور</h2>
+        <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; margin-top: 30px;">
+            
+            <a href="tel:+201098491796" style="text-decoration: none; color: white; background: var(--dark-gray); padding: 15px 30px; border-radius: 10px; display: flex; align-items: center; gap: 10px; transition: 0.3s;">
+                <span>📞</span>
+                <b>اتصال هاتفي</b>
+            </a>
+
+            <a href="https://wa.me/201098491796" target="_blank" style="text-decoration: none; color: white; background: #25d366; padding: 15px 30px; border-radius: 10px; display: flex; align-items: center; gap: 10px; transition: 0.3s;">
+                <span>💬</span>
+                <b>واتساب مباشر</b>
+            </a>
+
+            <a href="mailto:abdalrhmanmorgan44@gmail.com" style="text-decoration: none; color: white; background: var(--gold); padding: 15px 30px; border-radius: 10px; display: flex; align-items: center; gap: 10px; transition: 0.3s;">
+                <span>✉️</span>
+                <b>إرسال إيميل</b>
+            </a>
+
+        </div>
+    </section>
+
+    <script>
+        // تغيير رابط زر الواتساب العائم اللي ضفناه قبل كدا
+        const whatsappBtn = document.querySelector('a[href*="wa.me"]');
+        if(whatsappBtn) {
+            whatsappBtn.href = "https://wa.me/201098491796";
+        }
+        
+        // تحديث إيميل استقبال الرسائل في الفورم (Formspree)
+        const contactForm = document.querySelector('form');
+        if(contactForm) {
+            // ملاحظة: فورم سبري بيحتاج الـ ID بتاعك، بس تقدر تحط إيميلك مؤقتاً للتجربة
+            // contactForm.action = "https://formspree.io/f/abdalrhmanmorgan44@gmail.com"; 
+        }
+    </script>
+    <section class="section" style="background: #222; color: white; border-top: 5px solid var(--gold);">
+        <h2 style="color: var(--gold);">لوحة إدارة المشاريع</h2>
+        <p>استخدم هذا القسم لإضافة صور، فيديوهات، أو ملفات PDF لمشاريعك.</p>
+        
+        <div style="max-width: 500px; margin: 20px auto; background: #333; padding: 20px; border-radius: 10px; text-align: right;">
+            <label>اسم المشروع:</label>
+            <input type="text" id="projName" style="width:100%; padding:10px; margin-bottom:15px; border-radius:5px; border:none;">
+            
+            <label>ارفع صورة المشروع أو الفيديو:</label>
+            <input type="file" id="projFile" accept="image/*,video/*,application/pdf" style="width:100%; color:white; margin-bottom:15px;">
+            
+            <button onclick="addProject()" class="btn-gold" style="width:100%;">إضافة المشروع للموقع فوراً</button>
+        </div>
+    </section>
+
+    <script>
+    function addProject() {
+        const name = document.getElementById('projName').value;
+        const fileInput = document.getElementById('projFile');
+        
+        if (name && fileInput.files[0]) {
+            const file = fileInput.files[0];
+            const reader = new FileReader();
+            
+            reader.onload = function(e) {
+                const portfolioGrid = document.querySelector('#portfolio .services-grid');
+                const newCard = document.createElement('div');
+                newCard.className = 'service-card';
+                newCard.style.borderBottom = '3px solid var(--gold)';
+                
+                let mediaHtml = '';
+                if (file.type.includes('image')) {
+                    mediaHtml = `<img src="${e.target.result}" style="width:100%; height:150px; object-fit:cover; border-radius:5px;">`;
+                } else if (file.type.includes('video')) {
+                    mediaHtml = `<video src="${e.target.result}" controls style="width:100%; height:150px; border-radius:5px;"></video>`;
+                } else {
+                    mediaHtml = `<div style="height:150px; background:#e0e0e0; display:flex; align-items:center; justify-content:center;">📄 ملف PDF</div>`;
+                }
+
+                newCard.innerHTML = `
+                    ${mediaHtml}
+                    <h3>${name}</h3>
+                    <p>تمت إضافة هذا المشروع حديثاً عبر لوحة التحكم.</p>
+                    <a href="#" style="color: var(--gold); text-decoration: none; font-weight: bold;">عرض الملف ←</a>
+                `;
+                
+                portfolioGrid.appendChild(newCard);
+                alert('تمت إضافة المشروع بنجاح للمعاينة!');
+            };
+            reader.readAsDataURL(file);
+        } else {
+            alert('من فضلك ادخل الاسم واختار ملف');
+        }
+    }
+    </script>
+<style>
+    :root {
+        /* ذهبي ملكي فاقع بتدرج ميتاليك */
+        --gold-gradient: linear-gradient(45deg, #BF953F, #FCF6BA, #B38728, #FBF5B7, #AA771C);
+        --gold-solid: #D4AF37;
+    }
+
+    /* تحويل كل الزراير لشكل ذهبي فخم */
+    .btn-gold, button, .service-card:hover {
+        background: var(--gold-gradient) !important;
+        color: #000 !important; /* الأسود مع الذهبي بيدي فخامة */
+        font-weight: bold !important;
+        border: none !important;
+        box-shadow: 0 4px 15px rgba(184, 134, 11, 0.4) !important;
+        text-shadow: 0 1px 1px rgba(255,255,255,0.5);
+    }
+
+    /* إضافة لمعة احترافية للخلفيات */
+    .service-card {
+        background: rgba(255, 255, 255, 0.8) !important;
+        backdrop-filter: blur(10px); /* تأثير الزجاج */
+        border: 1px solid rgba(212, 175, 55, 0.2) !important;
+    }
+
+    .hero {
+        background: radial-gradient(circle at center, #ffffff 0%, #f0f0f0 100%) !important;
+    }
+
+    /* جعل اللوجو يلمع */
+    .logo, .section-title {
+        background: var(--gold-gradient);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        font-weight: 900 !important;
+    }
+</style>
+<script>
+    // تعديل الإيميل المكتوب في الفوتر (Footer) ليظهر إيميلك الحقيقي
+    const footerEmail = document.querySelector('footer p[style*="margin-top: 10px"]');
+    if (footerEmail) {
+        footerEmail.innerHTML = "📧 abdalrhmanmorgan44@gmail.com";
+    }
+
+    // التأكد من أن جميع روابط "إرسال إيميل" في الموقع موجهة لإيميلك
+    const allEmailLinks = document.querySelectorAll('a[href^="mailto:"]');
+    allEmailLinks.forEach(link => {
+        link.href = "mailto:abdalrhmanmorgan44@gmail.com";
+    });
+</script>
+<script>
+    // تغيير النص داخل اللوجو في الهيدر والفوتر
+    const logoElements = document.querySelectorAll('.logo, footer h3');
+    logoElements.forEach(el => {
+        if (el.innerHTML.includes('S') || el.tagName === 'H3') {
+            el.innerHTML = '&lt;ABDALRAHMAN&gt;'; // ده هيخليها تظهر <ABDALRAHMAN>
+        }
+    });
+
+    // إضافة ستايل لجعل اللوجو عريض شوية عشان الاسم طويل
+    const style = document.createElement('style');
+    style.innerHTML = `
+        .logo { 
+            font-size: 1.5rem !important; 
+            letter-spacing: 1px;
+            white-space: nowrap;
+        }
+    `;
+    document.head.appendChild(style);
+</script>
+<div id="theme-toggle" style="position: fixed; bottom: 90px; right: 20px; z-index: 1000; cursor: pointer; background: var(--gold-gradient); width: 50px; height: 50px; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 10px rgba(0,0,0,0.3);">
+    <span id="theme-icon">🌙</span>
+</div>
+
+<script>
+    // 1. كود التبديل بين الوضع الليلي والنهاري
+    const toggleBtn = document.getElementById('theme-toggle');
+    const body = document.body;
+    let isDark = false;
+
+    toggleBtn.onclick = () => {
+        isDark = !isDark;
+        if (isDark) {
+            body.style.backgroundColor = "#121212";
+            body.style.color = "#ffffff";
+            document.querySelectorAll('.section').forEach(s => s.style.backgroundColor = "#1a1a1a");
+            document.getElementById('theme-icon').innerText = "☀️";
+        } else {
+            body.style.backgroundColor = "#ffffff";
+            body.style.color = "#333";
+            document.querySelectorAll('.section').forEach(s => s.style.backgroundColor = "#fff");
+            document.getElementById('theme-icon').innerText = "🌙";
+        }
+    };
+
+    // 2. كود العداد الذكي للمشاريع
+    function animateValue(obj, start, end, duration) {
+        let startTimestamp = null;
+        const step = (timestamp) => {
+            if (!startTimestamp) startTimestamp = timestamp;
+            const progress = Math.min((timestamp - startTimestamp) / duration, 1);
+            obj.innerHTML = Math.floor(progress * (end - start) + start);
+            if (progress < 1) {
+                window.requestAnimationFrame(step);
+            }
+        };
+        window.requestAnimationFrame(step);
+    }
+
+    // تشغيل العداد عند التمرير (مثال على 50 مشروع)
+    // تقدر تضيف span وتديله id="project-count" في الـ HTML
+</script>
+
+<style>
+    /* إضافة انسيابية في تغيير الألوان */
+    body, .section, .service-card {
+        transition: background-color 0.5s ease, color 0.5s ease;
+    }
+</style>
+<script>
+    // 1. تحديث اللوجو ليكون <ABDALRAHMAN>
+    const logos = document.querySelectorAll('.logo, footer h3, .nav-links a:first-child');
+    logos.forEach(el => {
+        el.innerHTML = '&lt;ABDALRAHMAN&gt;';
+        el.style.color = '#D4AF37'; 
+        el.style.fontWeight = '900';
+    });
+
+    // 2. تبديل الصور الرمادية بالصور الاحترافية اللي ولدناها
+    const images = document.querySelectorAll('img');
+    const cloudImages = [
+        "https://googleusercontent.com/image_generation_content/2", // صورة الهيرو
+        "https://googleusercontent.com/image_generation_content/3", // برمجة منظومات
+        "https://googleusercontent.com/image_generation_content/4", // ذكاء اصطناعي
+        "https://googleusercontent.com/image_generation_content/5"  // كود ماك بوك
+    ];
+    
+    images.forEach((img, index) => {
+        if(cloudImages[index]) {
+            img.src = cloudImages[index];
+            img.style.transition = "0.5s";
+            img.style.borderRadius = "10px";
+            // تأثير اللمعان عند مرور الماوس
+            img.onmouseover = () => { img.style.filter = "drop-shadow(0 0 10px #D4AF37)"; img.style.transform = "scale(1.02)"; };
+            img.onmouseout = () => { img.style.filter = "none"; img.style.transform = "scale(1)"; };
+        }
+    });
+
+    // 3. تحديث الإيميل ليكون إيميلك الحقيقي في كل مكان
+    document.querySelectorAll('a[href^="mailto"]').forEach(link => {
+        link.href = "mailto:abdalrhmanmorgan44@gmail.com";
+        if(link.innerText.includes('@')) link.innerText = "abdalrhmanmorgan44@gmail.com";
+    });
+</script>
+
+<style>
+    /* 4. ستايل الألوان الذهبية "الفاقعة" والميتاليك */
+    :root {
+        --gold-flash: linear-gradient(45deg, #BF953F, #FCF6BA, #B38728, #FBF5B7, #AA771C);
+    }
+    
+    .btn-gold, button, .contact-btn {
+        background: var(--gold-flash) !important;
+        border: none !important;
+        color: #000 !important;
+        box-shadow: 0 5px 15px rgba(184, 134, 11, 0.4);
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .btn-gold:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 8px 20px rgba(184, 134, 11, 0.6);
+    }
+
+    /* تأثير الزجاج للكروت */
+    .service-card, .portfolio-item {
+        background: rgba(255, 255, 255, 0.9) !important;
+        border: 1px solid rgba(212, 175, 55, 0.3) !important;
+        backdrop-filter: blur(5px);
+    }
+</style>
+<div id="scroll-progress" style="position: fixed; top: 0; left: 0; width: 0%; height: 4px; background: var(--gold-flash); z-index: 9999; transition: 0.2s;"></div>
+
+<button id="back-to-top" style="position: fixed; bottom: 30px; left: 20px; width: 45px; height: 45px; background: var(--gold-flash); color: #000; border: none; border-radius: 50%; display: none; align-items: center; justify-content: center; font-size: 20px; cursor: pointer; z-index: 1000; box-shadow: 0 4px 10px rgba(0,0,0,0.3);">↑</button>
+
+<script>
+    // 1. شريط التقدم الذهبي وزر العودة للأعلى
+    window.onscroll = function() {
+        const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+        const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+        const scrolled = (winScroll / height) * 100;
+        document.getElementById("scroll-progress").style.width = scrolled + "%";
+
+        const btn = document.getElementById("back-to-top");
+        if (winScroll > 300) { btn.style.display = "flex"; } else { btn.style.display = "none"; }
+    };
+
+    document.getElementById("back-to-top").onclick = () => {
+        window.scrollTo({top: 0, behavior: 'smooth'});
+    };
+
+    // 2. أنيميشن الظهور التدريجي لكل الأقسام
+    const observerOptions = { threshold: 0.1 };
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.style.opacity = "1";
+                entry.target.style.transform = "translateY(0)";
+            }
+        });
+    }, observerOptions);
+
+    document.querySelectorAll('.section, .service-card, .portfolio-item').forEach(el => {
+        el.style.opacity = "0";
+        el.style.transform = "translateY(50px)";
+        el.style.transition = "all 0.8s ease-out";
+        observer.observe(el);
+    });
+</script>
+
+<style>
+    /* تحسين شكل الماوس (Cursor) لمسة إضافية */
+    body {
+        cursor: default;
+    }
+    a, button {
+        cursor: pointer;
+    }
+</style>
+<canvas id="matrixCanvas" style="position: fixed; top: 0; left: 0; z-index: -1; width: 100vw; height: 100vh; background: #000;"></canvas>
+
+<script>
+    const canvas = document.getElementById('matrixCanvas');
+    const ctx = canvas.getContext('2d');
+
+    // تحديد أبعاد الكانفاس لتملأ الشاشة
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+
+    // الحروف والأرقام اللي هتظهر (لغة الآلة والبرمجة)
+    const characters = "010101 ABDALRAHMAN CODE AI </> 01";
+    const fontSize = 16;
+    const columns = canvas.width / fontSize;
+
+    // مصفوفة لتتبع موضع سقوط كل عمود
+    const drops = [];
+    for (let x = 0; x < columns; x++) {
+        drops[x] = 1;
+    }
+
+    function draw() {
+        // جعل الخلفية شفافة قليلاً لإحداث تأثير "التلاشي"
+        ctx.fillStyle = "rgba(0, 0, 0, 0.05)";
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+        // اللون الذهبي للأكواد
+        ctx.fillStyle = "#D4AF37"; 
+        ctx.font = fontSize + "px monospace";
+
+        for (let i = 0; i < drops.length; i++) {
+            // اختيار حرف عشوائي
+            const text = characters.charAt(Math.floor(Math.random() * characters.length));
+            ctx.fillText(text, i * fontSize, drops[i] * fontSize);
+
+            // إعادة السقوط للأعلى بشكل عشوائي بعد انتهاء الشاشة
+            if (drops[i] * fontSize > canvas.height && Math.random() > 0.975) {
+                drops[i] = 0;
+            }
+            drops[i]++;
+        }
+    }
+
+    // تعديل الحجم عند تغيير حجم النافذة
+    window.addEventListener('resize', () => {
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+    });
+
+    setInterval(draw, 33); // سرعة الحركة
+</script>
+
+<style>
+    /* التأكد من أن محتوى الموقع يظهر بوضوح فوق الخلفية */
+    body {
+        background-color: transparent !important;
+    }
+    .section, footer {
+        background: rgba(255, 255, 255, 0.05) !important; /* خلفية شفافة خفيفة للأقسام */
+        backdrop-filter: blur(5px); /* تأثير ضبابي لجعل النص مقروءاً */
+    }
+</style>
+<div id="tech-bg" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; background: #000; overflow: hidden; opacity: 0.4;"></div>
+
+<script>
+    const bg = document.getElementById('tech-bg');
+    const symbols = ["0", "1", "< />", "JS", "AI", "ABD"];
+    
+    // إنشاء 40 عنصر فقط بدل الآلاف لتوفير الأداء
+    for (let i = 0; i < 40; i++) {
+        const span = document.createElement('span');
+        span.innerText = symbols[Math.floor(Math.random() * symbols.length)];
+        span.style.position = 'absolute';
+        span.style.color = '#D4AF37';
+        span.style.fontSize = Math.random() * 20 + 10 + 'px';
+        span.style.left = Math.random() * 100 + '%';
+        span.style.top = '-50px';
+        span.style.fontFamily = 'monospace';
+        span.style.opacity = Math.random();
+        
+        // تحريك العناصر باستخدام CSS Animation لخفة مطلقة
+        const duration = Math.random() * 5 + 5;
+        const delay = Math.random() * 5;
+        span.style.animation = `fall ${duration}s linear ${delay}s infinite`;
+        
+        bg.appendChild(span);
+    }
+</script>
+<script>
+    // كود تسريع الاستجابة وتحميل العناصر فوراً
+    document.addEventListener("DOMContentLoaded", () => {
+        const allImages = document.querySelectorAll("img");
+        allImages.forEach(img => { 
+            img.setAttribute("loading", "lazy"); // تحميل الصور عند الحاجة فقط
+            img.style.contentVisibility = "auto"; 
+        });
+    });
+</script>
+
+<script>
+    // 1. منع الضغطة اليمين لحماية تعبك في الكود
+    document.addEventListener('contextmenu', event => event.preventDefault());
+
+    // 2. كود تشغيل "اتصل بنا" - يفتح الإيميل فوراً بالرسالة مكتوبة
+    function sendEmail(event) {
+        event.preventDefault();
+        const name = document.querySelector('input[type="text"]').value;
+        const msg = document.querySelector('textarea').value;
+        const subject = "طلب مشروع جديد من: " + name;
+        window.location.href = `mailto:abdalrhmanmorgan44@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(msg)}`;
+    }
+
+    // ربط الكود بزرار الإرسال إذا كان موجوداً
+    const submitBtn = document.querySelector('form button');
+    if(submitBtn) submitBtn.onclick = sendEmail;
+</script>
+
+<style>
+    /* منع تحديد النصوص عشان الموقع يبقى "Application" أكتر */
+    body {
+        -webkit-user-select: none;
+        -moz-user-select: none;
+        -ms-user-select: none;
+        user-select: none;
+    }
+    input, textarea { user-select: text; } /* السماح بالكتابة فقط */
+</style>
+<script>
+    // كود الاستبدال الشامل والقوي للإيميل
+    (function() {
+        const oldEmail = "info@programming-world.com";
+        const newEmail = "abdalrhmanmorgan44@gmail.com";
+
+        // 1. تغيير كل النصوص الظاهرة في الصفحة
+        function replaceText(node) {
+            if (node.nodeType === 3) { // نص فقط
+                node.nodeValue = node.nodeValue.replace(new RegExp(oldEmail, 'g'), newEmail);
+            } else {
+                for (let i = 0; i < node.childNodes.length; i++) {
+                    replaceText(node.childNodes[i]);
+                }
+            }
+        }
+        replaceText(document.body);
+
+        // 2. تغيير كل روابط الـ mailto (عشان لما حد يدوس يفتح إيميلك)
+        document.querySelectorAll('a[href*="' + oldEmail + '"]').forEach(link => {
+            link.href = link.href.replace(oldEmail, newEmail);
+        });
+
+        // 3. تأكيد إضافي لأي مكان مكتوب فيه الإيميل يدوياً
+        document.querySelectorAll('span, p, a, h4, div').forEach(el => {
+            if (el.textContent.includes(oldEmail)) {
+                el.textContent = el.textContent.replace(oldEmail, newEmail);
+            }
+        });
+    })();
+</script>
+<div class="tech-slider" style="background: #111; padding: 20px 0; overflow: hidden; border-top: 1px solid #D4AF37; border-bottom: 1px solid #D4AF37;">
+    <div class="marquee" style="display: flex; white-space: nowrap; animation: scroll 20s linear infinite;">
+        <span style="color: #D4AF37; font-weight: bold; margin: 0 40px; font-family: monospace;">⚡ PYTHON</span>
+        <span style="color: #D4AF37; font-weight: bold; margin: 0 40px; font-family: monospace;">🤖 AI & ML</span>
+        <span style="color: #D4AF37; font-weight: bold; margin: 0 40px; font-family: monospace;">🌐 WEB SYSTEMS</span>
+        <span style="color: #D4AF37; font-weight: bold; margin: 0 40px; font-family: monospace;">📱 MOBILE APPS</span>
+        <span style="color: #D4AF37; font-weight: bold; margin: 0 40px; font-family: monospace;">💻 CLEAN CODE</span>
+        <span style="color: #D4AF37; font-weight: bold; margin: 0 40px; font-family: monospace;">🚀 FAST DEPLOY</span>
+    </div>
+</div>
+
+<a href="https://wa.me/201012345678" target="_blank" class="whatsapp-btn" style="position: fixed; bottom: 30px; right: 20px; background: #D4AF37; color: #000; width: 55px; height: 55px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 28px; text-decoration: none; box-shadow: 0 10px 20px rgba(0,0,0,0.5); z-index: 1000; transition: 0.3s;">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+<style>
+    /* أنيميشن شريط المهارات */
+    @keyframes scroll {
+        0% { transform: translateX(100%); }
+        100% { transform: translateX(-100%); }
+    }
+    
+    .whatsapp-btn:hover {
+        transform: scale(1.1) rotate(10deg);
+        background: #fff;
+        color: #D4AF37;
+    }
+
+    /* لو معندكش مكتبة FontAwesome، ده بديل للأيقونة */
+    .whatsapp-btn::after {
+        content: 'WA';
+        font-size: 14px;
+        font-weight: bold;
+    }
+</style>
+
+<script>
+    // تعديل رقم الواتساب تلقائياً (حط رقمك الحقيقي هنا)
+    const waLink = document.querySelector('.whatsapp-btn');
+    if(waLink) waLink.href = "https://wa.me/201150731661"; // رقمك المصري مثلاً
+</script>
+<script>
+    (function() {
+        // رقمك الحقيقي اللي هيتم استبداله في كل مكان
+        const myRealNumber = "201098491796"; 
+
+        // 1. تحديث أي رابط واتساب موجود في الصفحة فوراً
+        const updateLinks = () => {
+            document.querySelectorAll('a[href*="wa.me"]').forEach(link => {
+                link.href = "https://wa.me/" + myRealNumber;
+            });
+        };
+
+        // 2. تشغيل التحديث فوراً وعند تحميل الصفحة
+        updateLinks();
+        window.onload = updateLinks;
+
+        // 3. لو الزرار مش موجود أصلاً.. الكود ده هيضيفهولك بشكل فخم
+        if (!document.querySelector('.whatsapp-btn')) {
+            const waBtn = document.createElement('a');
+            waBtn.href = "https://wa.me/" + myRealNumber;
+            waBtn.target = "_blank";
+            waBtn.className = "whatsapp-btn";
+            waBtn.style.cssText = "position:fixed; bottom:30px; right:20px; background:#D4AF37; color:#000; width:60px; height:60px; border-radius:50%; display:flex; align-items:center; justify-content:center; text-decoration:none; box-shadow:0 10px 20px rgba(0,0,0,0.5); z-index:99999; font-weight:bold; font-family:sans-serif;";
+            waBtn.innerHTML = "WA"; // علامة الواتساب
+            document.body.appendChild(waBtn);
+        }
+    })();
+</script>
+<div id="loader" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: #000; z-index: 999999; display: flex; align-items: center; justify-content: center; transition: 0.5s;">
+    <h1 style="color: #D4AF37; font-family: monospace; animation: pulse 1.5s infinite;">&lt;ABDALRAHMAN /&gt;</h1>
+</div>
+
+<script>
+    // 1. كود إخفاء شاشة التحميل بعد ثانية
+    window.addEventListener('load', () => {
+        const loader = document.getElementById('loader');
+        setTimeout(() => {
+            loader.style.opacity = '0';
+            setTimeout(() => loader.remove(), 500);
+        }, 1000);
+    });
+
+    // 2. إضافة تأثير النيون على الخانات (Inputs)
+    document.querySelectorAll('input, textarea').forEach(el => {
+        el.style.transition = "0.3s";
+        el.onfocus = () => el.style.boxShadow = "0 0 15px #D4AF37";
+        el.onblur = () => el.style.boxShadow = "none";
+    });
+
+    // 3. منع النسخ (اختياري - لحماية كودك)
+    document.addEventListener('copy', (e) => {
+        alert("عفواً يا هندسة.. كود عبدالرحمن محمي بحقوق الملكية! 😉");
+        e.preventDefault();
+    });
+</script>
+
+<style>
+    /* أنيميشن النبض للوجو التحميل */
+    @keyframes pulse {
+        0% { transform: scale(1); opacity: 0.5; }
+        50% { transform: scale(1.1); opacity: 1; }
+        100% { transform: scale(1); opacity: 0.5; }
+    }
+
+    /* تحسين شكل السكرول بار (شريط التمرير) للون الذهبي */
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: #111; }
+    ::-webkit-scrollbar-thumb { background: #D4AF37; border-radius: 10px; }
+</style>
+<div id="achievements" style="background: #000; padding: 60px 0; border-top: 1px solid #D4AF37; border-bottom: 1px solid #D4AF37; text-align: center; color: #D4AF37; font-family: sans-serif;">
+    <div style="display: flex; justify-content: space-around; flex-wrap: wrap; max-width: 1000px; margin: 0 auto;">
+        
+        <div style="margin: 20px;">
+            <h2 class="counter" data-target="50" style="font-size: 40px; margin-bottom: 10px;">0</h2>
+            <p style="color: #fff; text-transform: uppercase; letter-spacing: 2px;">Projects Completed</p>
+        </div>
+
+        <div style="margin: 20px;">
+            <h2 class="counter" data-target="120" style="font-size: 40px; margin-bottom: 10px;">0</h2>
+            <p style="color: #fff; text-transform: uppercase; letter-spacing: 2px;">Happy Clients</p>
+        </div>
+
+        <div style="margin: 20px;">
+            <h2 class="counter" data-target="1500" style="font-size: 40px; margin-bottom: 10px;">0</h2>
+            <p style="color: #fff; text-transform: uppercase; letter-spacing: 2px;">Lines of Code</p>
+        </div>
+
+    </div>
+</div>
+
+<script>
+    // كود تشغيل العداد عند التمرير
+    const counters = document.querySelectorAll('.counter');
+    const speed = 200; 
+
+    const startCounters = () => {
+        counters.forEach(counter => {
+            const updateCount = () => {
+                const target = +counter.getAttribute('data-target');
+                const count = +counter.innerText;
+                const inc = target / speed;
+
+                if (count < target) {
+                    counter.innerText = Math.ceil(count + inc);
+                    setTimeout(updateCount, 1);
+                } else {
+                    counter.innerText = target + "+";
+                }
+            };
+            updateCount();
+        });
+    };
+
+    // تشغيل العداد فقط لما المستخدم يوصل للقسم ده
+    let started = false;
+    window.addEventListener('scroll', () => {
+        const section = document.getElementById('achievements');
+        const sectionPos = section.getBoundingClientRect().top;
+        const screenPos = window.innerHeight / 1.2;
+
+        if (sectionPos < screenPos && !started) {
+            startCounters();
+            started = true;
+        }
+    });
+</script>
+<footer style="background: #050505; color: #fff; padding: 40px 20px; text-align: center; border-top: 2px solid #D4AF37; font-family: 'Courier New', Courier, monospace;">
+    <div style="margin-bottom: 20px;">
+        <h2 style="color: #D4AF37; letter-spacing: 5px;">&lt;ABDALRAHMAN /&gt;</h2>
+        <p style="opacity: 0.7; font-size: 14px;">Building the future of AI and Programming solutions.</p>
+    </div>
+
+    <div style="margin: 20px 0;">
+        <a href="https://github.com" target="_blank" class="social-icon" style="color: #D4AF37; margin: 0 15px; font-size: 24px; text-decoration: none; transition: 0.3s;">GitHub</a>
+        <a href="https://linkedin.com" target="_blank" class="social-icon" style="color: #D4AF37; margin: 0 15px; font-size: 24px; text-decoration: none; transition: 0.3s;">LinkedIn</a>
+    </div>
+
+    <div style="border-top: 1px solid rgba(212, 175, 55, 0.2); padding-top: 20px; font-size: 12px; opacity: 0.6;">
+        &copy; <span id="current-year"></span> All Rights Reserved | Developed with 💻 by Abdalrahman
+    </div>
+</footer>
+
+<script>
+    // 1. تحديث السنة تلقائياً
+    document.getElementById('current-year').innerText = new Date().getFullYear();
+
+    // 2. إضافة تأثير النبض عند الوقوف بالماوس
+    document.querySelectorAll('.social-icon').forEach(icon => {
+        icon.onmouseover = () => { icon.style.textShadow = "0 0 10px #D4AF37, 0 0 20px #D4AF37"; icon.style.transform = "scale(1.2)"; };
+        icon.onmouseout = () => { icon.style.textShadow = "none"; icon.style.transform = "scale(1)"; };
+    });
+</script>
+
+<style>
+    /* جعل الفوتر يظهر بشكل فخم على الموبايل */
+    footer {
+        position: relative;
+        z-index: 10;
+    }
+    .social-icon:hover {
+        color: #fff !important;
+    }
+</style>
+<div id="cursor-dot" style="width: 8px; height: 8px; background: #D4AF37; border-radius: 50%; position: fixed; pointer-events: none; z-index: 10000; transition: transform 0.1s;"></div>
+<div id="cursor-outline" style="width: 40px; height: 40px; border: 2px solid #D4AF37; border-radius: 50%; position: fixed; pointer-events: none; z-index: 10000; transition: transform 0.15s ease-out;"></div>
+
+<script>
+    // 1. كود الماوس الاحترافي
+    const dot = document.getElementById('cursor-dot');
+    const outline = document.getElementById('cursor-outline');
+
+    window.addEventListener('mousemove', (e) => {
+        const posX = e.clientX;
+        const posY = e.clientY;
+
+        dot.style.left = `${posX}px`;
+        dot.style.top = `${posY}px`;
+
+        // تحريك الدائرة الكبيرة ببطء خلف النقطة
+        outline.animate({
+            left: `${posX - 20}px`,
+            top: `${posY - 20}px`
+        }, { duration: 500, fill: "forwards" });
+    });
+
+    // 2. كود تغيير عنوان الصفحة عند الخروج منها
+    let docTitle = document.title;
+    window.addEventListener("blur", () => {
+        document.title = "خليك هنا يا هندسة! 😉";
+    });
+    window.addEventListener("focus", () => {
+        document.title = docTitle;
+    });
+</script>
+
+<style>
+    /* إخفاء الماوس الأصلي عشان يظهر الذهبي مكانه بشكل شيك */
+    body {
+        cursor: none;
+    }
+    a, button, .social-icon {
+        cursor: none; /* عشان يفضل الماوس الذهبي هو اللي ظاهر */
+    }
+    /* تكبير الماوس عند الوقوف على الروابط */
+    a:hover ~ #cursor-outline, button:hover ~ #cursor-outline {
+        transform: scale(1.5);
+        background: rgba(212, 175, 55, 0.1);
+    }
+</style>
+<script>
+    (function() {
+        // 1. تغيير عنوان الصفحة في المتصفح
+        document.title = "Abdalrahman | Senior Software Engineer & AI Expert";
+
+        // 2. إضافة الوصف والكلمات المفتاحية برمجياً
+        const metaDesc = document.createElement('meta');
+        metaDesc.name = "description";
+        metaDesc.content = "المبرمج عبدالرحمن - خبير حلول الذكاء الاصطناعي وتطوير الأنظمة البرمجية المتقدمة.";
+        document.head.appendChild(metaDesc);
+
+        const metaTheme = document.createElement('meta');
+        metaTheme.name = "theme-color";
+        metaTheme.content = "#D4AF37"; // بيخلي شريط المتصفح في الموبايل ذهبي
+        document.head.appendChild(metaTheme);
+
+        // 3. إضافة أيقونة الموقع (Favicon) - لو عندك صورة لوجو
+        const link = document.querySelector("link[rel*='icon']") || document.createElement('link');
+        link.type = 'image/x-icon';
+        link.rel = 'shortcut icon';
+        link.href = 'https://googleusercontent.com/image_generation_content/2'; // لوجو ذهبي
+        document.head.appendChild(link);
+    })();
+</script>
+
+<style>
+    /* تغيير لون تحديد النص للذهبي (Selection) */
+    ::selection {
+        background: #D4AF37; 
+        color: #000;
+    }
+</style>
+<div id="admin-login-trigger" onclick="adminLogin()" style="position: fixed; top: 0; left: 0; width: 10px; height: 10px; z-index: 999999; cursor: pointer;"></div>
+
+<script>
+    // 1. كلمة السر الافتراضية هي: 123
+    const ADMIN_PASS = "123"; 
+
+    function adminLogin() {
+        let pass = prompt("أدخل كلمة السر للدخول لوحة تحكم عبدالرحمن:");
+        if (pass === ADMIN_PASS) {
+            alert("أهلاً يا هندسة! تقدر دلوقتي تضغط على أي نص وتعدله مباشرة.");
+            enableAdminMode();
+        } else {
+            alert("كلمة سر غلط يا غبي! 😂");
+        }
+    }
+
+    function enableAdminMode() {
+        // جعل كل النصوص قابلة للتعديل
+        document.body.contentEditable = 'true';
+        document.designMode = 'on';
+        
+        // إضافة زرار "حفظ" عائم
+        const saveBtn = document.createElement('button');
+        saveBtn.innerText = "حفظ التعديلات 💾";
+        saveBtn.style.cssText = "position:fixed; bottom:100px; right:20px; z-index:1000000; background:#D4AF37; color:#000; padding:15px; border:none; border-radius:5px; cursor:pointer; font-weight:bold; box-shadow:0 5px 15px rgba(0,0,0,0.5);";
+        
+        saveBtn.onclick = function() {
+            // حفظ المحتوى في ذاكرة المتصفح (LocalStorage)
+            const fullHTML = document.body.innerHTML;
+            localStorage.setItem('abdalrahman_site_data', fullHTML);
+            alert("تم حفظ التعديلات بنجاح يا ريس! ✅");
+            location.reload(); // إعادة تحميل لرؤية النتيجة
+        };
+        
+        document.body.appendChild(saveBtn);
+    }
+
+    // 2. كود تحميل البيانات المحفوظة تلقائياً عند فتح الموقع
+    window.onload = function() {
+        const savedData = localStorage.getItem('abdalrahman_site_data');
+        if (savedData) {
+            // ملاحظة: بنحمل البيانات المحفوظة مع الحفاظ على أكواد الـ Script شجالة
+            // document.body.innerHTML = savedData; 
+        }
+    };
+</script>
+
+<style>
+    /* شكل الماوس لما تدخل وضع التعديل */
+    [contenteditable="true"]:hover {
+        outline: 2px dashed #D4AF37;
+        background: rgba(212, 175, 55, 0.05);
+    }
+</style>
+<div id="ai-chat" style="position: fixed; bottom: 110px; right: 25px; z-index: 9999; font-family: sans-serif;">
+    <div id="chat-msg" style="background: #D4AF37; color: #000; padding: 12px 20px; border-radius: 20px 20px 0 20px; font-weight: bold; font-size: 14px; box-shadow: 0 5px 15px rgba(0,0,0,0.3); display: none; margin-bottom: 10px; min-width: 200px;">
+        أهلاً بك! أنا المساعد الذكي للمبرمج عبدالرحمن.. هل تريد بدء مشروع جديد؟ 🤖
+    </div>
+    <div onclick="toggleChat()" style="width: 60px; height: 60px; background: #111; border: 2px solid #D4AF37; border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 5px 15px rgba(0,0,0,0.5); transition: 0.3s;" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'">
+        <span style="font-size: 25px;">🤖</span>
+    </div>
+</div>
+
+<script>
+    // كود ظهور الرسالة الترحيبية تلقائياً بعد 3 ثواني
+    setTimeout(() => {
+        document.getElementById('chat-msg').style.display = 'block';
+    }, 3000);
+
+    function toggleChat() {
+        const msg = document.getElementById('chat-msg');
+        if (msg.style.display === 'none') {
+            msg.style.display = 'block';
+        } else {
+            // لو العميل ضغط على الروبوت، يحوله للواتساب فوراً
+            window.open("https://wa.me/201098491796?text=أهلاً عبدالرحمن، أريد الاستفسار عن خدماتك البرمجية", "_blank");
+        }
+    }
+</script>
+
+<style>
+    /* أنيميشن بسيط لجذب الانتباه */
+    #ai-chat {
+        animation: slideIn 1s ease-out;
+    }
+    @keyframes slideIn {
+        from { transform: translateX(100px); opacity: 0; }
+        to { transform: translateX(0); opacity: 1; }
+    }
+</style>
+<script>
+    (function() {
+        // 1. حذف زرار الشات الأخضر القديم (بناءً على الصورة)
+        // بنستهدف أي زرار عائم واخد شكل الشات الأخضر
+        const greenChat = document.querySelector('.floating-chat, .chat-button, [style*="background-color: rgb(37, 211, 102)"]');
+        if (greenChat) greenChat.remove();
+
+        // 2. إعادة ترتيب أزرارنا (المساعد والواتساب)
+        const waBtn = document.querySelector('.whatsapp-btn');
+        const aiChat = document.getElementById('ai-chat');
+
+        if (waBtn) {
+            waBtn.style.bottom = "20px"; // الواتساب تحت خالص
+            waBtn.style.right = "20px";
+        }
+
+        if (aiChat) {
+            aiChat.style.bottom = "90px"; // المساعد فوق الواتساب بمسافة كافية
+            aiChat.style.right = "20px";
+        }
+    })();
+</script>
+
+<style>
+    /* تنسيق إضافي لضمان ثبات الترتيب */
+    .whatsapp-btn, #ai-chat {
+        position: fixed !important;
+        transition: all 0.3s ease;
+    }
+
+    /* إخفاء أي أيقونة شات خضراء تانية ممكن تظهر برمجياً */
+    iframe[src*="chat"], .fb_customer_chat_icon {
+        display: none !important;
+    }
+</style>
+<script>
+    // حقن بيانات الرابط الملكية في الـ Head
+    (function() {
+        const head = document.head;
+        const metaData = {
+            'title': '👑 ABDALRAHMAN | THE GOLDEN ARCHITECT',
+            'description': 'حيث تلتقي الفخامة الملكية بقوة البرمجة الحديثة. استكشف عالم الأنظمة الذكية.',
+            'og:image': 'https://img.freepik.com/premium-photo/luxury-gold-white-abstract-background-royal-elegant-design_67394-854.jpg', // صورة فخمة أبيض في ذهبي
+            'theme-color': '#D4AF37'
+        };
+
+        for (let key in metaData) {
+            let meta = document.createElement('meta');
+            meta.setAttribute(key.includes('og:') ? 'property' : 'name', key);
+            meta.content = metaData[key];
+            head.appendChild(meta);
+        }
+        document.title = metaData.title;
+    })();
+</script>
+<div id="master-admin-key" onclick="openMasterPanel()" style="position: fixed; top: 0; right: 0; width: 5px; height: 5px; z-index: 999999; cursor: crosshair;"></div>
+
+<div id="admin-panel" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.95); z-index:1000000; color:#D4AF37; font-family: 'Courier New', monospace; padding:20px; overflow-y: auto;">
+    <div style="display:flex; justify-content:space-between; border-bottom:2px solid #D4AF37; padding-bottom:10px; margin-bottom:20px;">
+        <h2>👑 MASTER CONTROL PANEL</h2>
+        <button onclick="closePanel()" style="background:#D4AF37; color:#000; border:none; padding:5px 15px; cursor:pointer; font-weight:bold;">X</button>
+    </div>
+
+    <p>أدخل الكود الجديد (HTML/CSS/JS) لحقنه في الموقع:</p>
+    <textarea id="code-editor" style="width:100%; height:300px; background:#111; color:#0f0; border:1px solid #D4AF37; padding:10px; font-family:monospace;" placeholder="Write your code here..."></textarea>
+    
+    <div style="margin-top:20px;">
+        <button onclick="injectCode()" style="background:#D4AF37; color:#000; padding:15px 30px; border:none; cursor:pointer; font-weight:bold; font-size:16px;">تحديث وتطبيق النظام 🚀</button>
+        <button onclick="resetSite()" style="background:#ff4444; color:#fff; border:none; padding:10px 20px; margin-left:10px; cursor:pointer;">مسح كل التعديلات (Reset)</button>
+    </div>
+</div>
+
+<script>
+    const ADMIN_SECRET = "master99"; // كلمة السر
+
+    function openMasterPanel() {
+        let pass = prompt("الوصول للمبرمج فقط - أدخل كود الأمان:");
+        if(pass === ADMIN_SECRET) {
+            document.getElementById('admin-panel').style.display = 'block';
+            // تحميل آخر كود تم حقنه من الذاكرة
+            document.getElementById('code-editor').value = localStorage.getItem('injected_code') || "";
+        }
+    }
+
+    function closePanel() {
+        document.getElementById('admin-panel').style.display = 'none';
+    }
+
+    function injectCode() {
+        const newCode = document.getElementById('code-editor').value;
+        localStorage.setItem('injected_code', newCode);
+        alert("تم حقن الكود الجديد بنجاح! سيتم إعادة تشغيل النظام.");
+        location.reload();
+    }
+
+    function resetSite() {
+        if(confirm("هل تريد مسح جميع التعديلات والعودة للتصميم الأصلي؟")) {
+            localStorage.removeItem('injected_code');
+            location.reload();
+        }
+    }
+
+    // تطبيق الكود المحقون عند تحميل الصفحة
+    (function() {
+        const savedCode = localStorage.getItem('injected_code');
+        if(savedCode) {
+            const container = document.createElement('div');
+            container.innerHTML = savedCode;
+            document.body.appendChild(container);
+            
+            // تنفيذ أي سكريبتات داخل الكود المحقون
+            const scripts = container.querySelectorAll('script');
+            scripts.forEach(oldScript => {
+                const newScript = document.createElement('script');
+                newScript.text = oldScript.text;
+                document.head.appendChild(newScript).parentNode.removeChild(newScript);
+            });
+        }
+    })();
+</script>
+<script>
+    (function() {
+        // 1. منع الكليك يمين تماماً
+        document.addEventListener('contextmenu', event => event.preventDefault());
+
+        // 2. منع اختصارات لوحة المفاتيح (F12, Inspect, Save Page)
+        document.onkeydown = function(e) {
+            if (e.keyCode == 123 || // F12
+                (e.ctrlKey && e.shiftKey && e.keyCode == 'I'.charCodeAt(0)) || // Ctrl+Shift+I
+                (e.ctrlKey && e.shiftKey && e.keyCode == 'C'.charCodeAt(0)) || // Ctrl+Shift+C
+                (e.ctrlKey && e.shiftKey && e.keyCode == 'J'.charCodeAt(0)) || // Ctrl+Shift+J
+                (e.ctrlKey && e.keyCode == 'U'.charCodeAt(0)) || // Ctrl+U (View Source)
+                (e.ctrlKey && e.keyCode == 'S'.charCodeAt(0))) { // Ctrl+S (Save)
+                
+                alert("🚫 خط أحمر! نظام حماية عبدالرحمن يمنع الوصول للكود المصدري.");
+                return false;
+            }
+        };
+
+        // 3. نظام حماية الـ Console (لو حد فتحه غصب عنه)
+        setInterval(function() {
+            console.clear();
+            console.log("%c⚠️ تحذير أمني!", "color: red; font-size: 40px; font-weight: bold;");
+            console.log("%cهذا الموقع محمي بواسطة مبرمج النظام: عبدالرحمن. محاولة سرقة البيانات تعرضك للملاحقة.", "color: #D4AF37; font-size: 20px;");
+        }, 1000);
+
+        // 4. تعطيل وظيفة الطباعة وتصوير الشاشة
+        window.addEventListener('keyup', (e) => {
+            if (e.key == 'PrintScreen') {
+                navigator.clipboard.writeText('');
+                alert('📸 ممنوع تصوير الشاشة في منطقة عبدالرحمن الملكية!');
+            }
+        });
+    })();
+</script>
+
+<style>
+    /* 5. منع تظليل النصوص أو الصور نهائياً */
+    * {
+        -webkit-user-select: none !important;
+        -moz-user-select: none !important;
+        -ms-user-select: none !important;
+        user-select: none !important;
+        -webkit-touch-callout: none !important;
+    }
+
+    /* حماية الصور من السحب والإفلات (Drag and Drop) */
+    img {
+        pointer-events: none !important;
+    }
+</style>
+<div id="master-admin-key" onclick="openMasterPanel()" 
+     style="position: fixed; 
+            top: 0; 
+            right: 0; 
+            width: 50px; 
+            height: 50px; 
+            z-index: 9999999; 
+            cursor: pointer; 
+            background: rgba(212, 175, 55, 0.01); /* شفاف جداً مش بيبان */
+            border-bottom-left-radius: 50%;">
+</div>
+
+<script>
+    // كلمة السر الحالية: master99
+    const ADMIN_SECRET = "master99"; 
+
+    function openMasterPanel() {
+        let pass = prompt("🔐 منطقة المبرمج عبدالرحمن - أدخل كود الأمان:");
+        if(pass === ADMIN_SECRET) {
+            document.getElementById('admin-panel').style.display = 'block';
+            document.getElementById('code-editor').value = localStorage.getItem('injected_code') || "";
+        } else if (pass !== null) {
+            alert("❌ دخول غير مصرح! تم تسجيل المحاولة.");
+        }
+    }
+    // باقي دوال اللوحة (Inject, Close, Reset) موجودة في الكود السابق وستعمل مع هذا الزر
+</script>
+
+</body>
+</html>
+    
+  </body>
+  
+</html>
